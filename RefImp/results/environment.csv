@@ -1,0 +1,2 @@
+date,implementation_version,platform,machine,processor,logical_cpus,performance_cores,efficiency_cores,memory_bytes,python,numpy,openssl
+2026-12-12T02:46:25,1.0,macOS-27.2-arm64-arm-64bit,arm64,Apple M2,8,4,4,17179869184,3.12.3,2.3.1,OpenSSL 3.0.13 30 Jan 2024

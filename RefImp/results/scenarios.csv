@@ -1,0 +1,19 @@
+parameter_set,t,scenario,status,valid,honest_aborts,rounds_total,round_1_median_ms,round_2_median_ms,round_3_median_ms,combine_ms,verify_ms,bytes_sent_per_honest_signer,bytes_received_per_honest_signer,identified,replay_round_3,replay_round_2
+Thimza-I,16,honest,valid,True,0,3,3.800875,0.0275625,2.6479585,2.632792,2.200083,16787,69263,,,
+Thimza-I,16,bad_opening,aborted_round_3,,15,3,3.497708,0.027416,0.230792,0.0,0.0,4244,69263,16,,
+Thimza-I,16,bad_response,rejected_at_combine,False,0,3,3.828292,0.0275,2.227292,2.387875,0.0,16787,69263,,,
+Thimza-I,16,withheld_opening,valid,True,0,5,3.7229795,0.027396,1.919479,2.272167,2.18625,21029,70651,,,
+Thimza-I,16,split_view,rejected_at_combine,False,0,3,3.515917,0.02725,2.240292,2.405042,0.0,16787,69263,,,
+Thimza-I,16,replay,valid,True,0,3,3.9376465,0.0272915,2.066188,3.998417,3.970084,16787,69263,,abort 1,abort 4
+Thimza-I,64,honest,valid,True,0,3,3.936833,0.08777099999999999,5.4001874999999995,6.61875,4.097666,16787,276815,,,
+Thimza-I,64,bad_opening,aborted_round_3,,63,3,3.828625,0.151458,0.906042,0.0,0.0,4244,276815,64,,
+Thimza-I,64,bad_response,rejected_at_combine,False,0,3,3.80625,0.087416,5.034625,4.820375,0.0,16787,276815,,,
+Thimza-I,64,withheld_opening,valid,True,0,5,3.916604,0.08785399999999999,5.0185414999999995,4.682625,2.950208,21029,282139,,,
+Thimza-I,64,split_view,rejected_at_combine,False,0,3,3.933,0.087209,5.024417,3.264917,0.0,16787,276815,,,
+Thimza-I,64,replay,valid,True,0,3,3.7973749999999997,0.1515205,5.0348334999999995,3.528542,2.196208,16787,276815,,abort 1,abort 4
+Thimza-I,256,honest,valid,True,0,3,3.9983334999999998,0.33347950000000004,18.991396,8.788541,2.167583,16787,1107023,,,
+Thimza-I,256,bad_opening,aborted_round_3,,255,3,4.003166,0.334041,3.571709,0.0,0.0,4244,1107023,256,,
+Thimza-I,256,bad_response,rejected_at_combine,False,0,3,3.986167,0.331792,18.645125,9.499709,0.0,16787,1107023,,,
+Thimza-I,256,withheld_opening,valid,True,0,5,3.9616664999999998,0.33329149999999996,18.571813,10.947459,2.588958,21029,1128091,,,
+Thimza-I,256,split_view,rejected_at_combine,False,0,3,3.949792,0.332375,18.435209,11.984459,0.0,16787,1107023,,,
+Thimza-I,256,replay,valid,True,0,3,3.947958,0.332375,18.6278335,17.2,2.153292,16787,1107023,,abort 1,abort 4

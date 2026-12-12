@@ -1,0 +1,68 @@
+[
+ {
+  "parameter_set": "Thimza-I",
+  "part": "z",
+  "coefficients": 2048,
+  "sigma": 4469584359280.004,
+  "low_bits": 42,
+  "width_bits": 45,
+  "expected_unary_bits": 2820.9738384146262,
+  "unary_budget_bits": 4096,
+  "log2_overflow_bound": -1191.7652790379914
+ },
+ {
+  "parameter_set": "Thimza-I",
+  "part": "h",
+  "coefficients": 2560,
+  "sigma": 4.065063293892312,
+  "low_bits": 2,
+  "width_bits": 5,
+  "expected_unary_bits": 3735.2658895970517,
+  "unary_budget_bits": 5120,
+  "log2_overflow_bound": -1066.980208017717
+ },
+ {
+  "parameter_set": "Thimza-III",
+  "part": "z",
+  "coefficients": 3072,
+  "sigma": 4467602877430.23,
+  "low_bits": 42,
+  "width_bits": 45,
+  "expected_unary_bits": 4230.4505155634015,
+  "unary_budget_bits": 6144,
+  "log2_overflow_bound": -1790.752573582525
+ },
+ {
+  "parameter_set": "Thimza-III",
+  "part": "h",
+  "coefficients": 3584,
+  "sigma": 4.0632611466482835,
+  "low_bits": 2,
+  "width_bits": 5,
+  "expected_unary_bits": 5228.123355708582,
+  "unary_budget_bits": 7168,
+  "log2_overflow_bound": -1496.6415058381976
+ },
+ {
+  "parameter_set": "Thimza-V",
+  "part": "z",
+  "coefficients": 3584,
+  "sigma": 4533879990630.509,
+  "low_bits": 42,
+  "width_bits": 45,
+  "expected_unary_bits": 4975.003375578199,
+  "unary_budget_bits": 7168,
+  "log2_overflow_bound": -1971.118887102201
+ },
+ {
+  "parameter_set": "Thimza-V",
+  "part": "h",
+  "coefficients": 4096,
+  "sigma": 2.0617699149763706,
+  "low_bits": 1,
+  "width_bits": 4,
+  "expected_unary_bits": 6407.8172921836795,
+  "unary_budget_bits": 8192,
+  "log2_overflow_bound": -1042.5430711880942
+ }
+]
