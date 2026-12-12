@@ -47,6 +47,3 @@ python3 experiments/make_figures.py       # show the results as figures
   perturbation and the key rounding residue from their precise distributions and compares the
   largest signature norm with the verification bound $B$.
 * `make_figures.py` reads the results and writes the results as figures into `figures/`.
-
-## License
-This project and its implementation are released under the Apache License 2.0.
