@@ -1,6 +1,6 @@
-# Thimza Reference Implementation
+# $\textsf{Thimza}$ Reference Implementation
 
-Threshold signatures over lattices face two practical problems. The messages of each signing round grow with the size of the signer set, and the parties often keep a state between sessions, which complicates deployment. Thimza is a three round threshold signature scheme over module lattices in the sense of Threshold Raccoon, which keeps the parties stateless across sessions and sends short messages in every round. This folder contains the reference implementation of Thimza, which accompanies the Technical Specification (TechSpec) and the Report on Experimental Evaluation (ExpEval) of the Thimza package.
+Threshold signatures over lattices face two practical problems. The messages of each signing round grow with the size of the signer set, and the parties often keep a state between sessions, which complicates deployment. $\textsf{Thimza}$ is a three round threshold signature scheme over module lattices in the sense of Threshold Raccoon, which keeps the parties stateless across sessions and sends short messages in every round. This folder contains the reference implementation of $\textsf{Thimza}$, which accompanies the Technical Specification (TechSpec) and the Report on Experimental Evaluation (ExpEval) of the $\textsf{Thimza}$ package.
 
 The implementation is written in Python 3 with NumPy. It covers key generation by a trusted dealer, the three signing rounds, the combiner, verification, all byte encodings, known answer tests (KATs), a benchmark suite, a networked execution over TCP with separate worker processes, and executions with corrupted parties. The source code contains no comments, and this file serves as its documentation.
 
