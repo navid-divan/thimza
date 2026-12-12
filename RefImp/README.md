@@ -4,15 +4,6 @@ Threshold signatures over lattices face two practical problems. The messages of 
 
 The implementation is written in Python 3 with NumPy. It covers key generation by a trusted dealer, the three signing rounds, the combiner, verification, all byte encodings, known answer tests (KATs), a benchmark suite, a networked execution over TCP with separate worker processes, and executions with corrupted parties. The source code contains no comments, and this file serves as its documentation.
 
-## Authors and Contacts
-
-| Author | Affiliation | Email |
-|---|---|---|
-| Navid Abapour (primary contact) | Surrey Centre for Cyber Security, University of Surrey, UK | n.abapour@surrey.ac.uk |
-| Hamidreza Amini Khorasgani | Department of Computer Science, Purdue University, USA | haminikh@purdue.edu |
-
-The team mailing list is thimza@googlegroups.com, and the public repository of the project is https://github.com/navid-divan/thimza.
-
 ## Requirements
 
 The core code needs Python 3.9 or later and NumPy 1.24 or later. The plotting command needs matplotlib 3.5 or later in addition. The hash functions SHAKE256 and SHA3-256 come from the `hashlib` module of the Python standard library, so no cryptographic library is required. The test suite passes with Python 3.12.3 and NumPy 2.3.1, and with Python 3.9.6 and NumPy 1.24.3. The file `requirements-lock.txt` lists the exact versions of all dependencies that produced the measurements in `results/`. On the Baseline Platform of the Threshold Call, Ubuntu 24.04 or 26.04, the virtual environment of the build script needs the system package `python3-venv`, which `sudo apt install python3-venv` installs.
@@ -209,5 +200,4 @@ The implementation favors clarity over speed, as the Threshold Call asks of the 
 This implementation serves as a reference for the specification and for the evaluation. It is not constant time, since Python integers, NumPy arithmetic, rejection sampling and the table search of the Gaussian sampler depend on secret values. It does not erase secret values from memory, and key generation relies on a trusted dealer. It should not protect real data in its current form.
 
 ## License
-
-The code is released under the MIT License, see `LICENSE`. NumPy is distributed under the `BSD-3-Clause` license, and matplotlib, which only the figures need, is distributed under the matplotlib license, which is based on the license of the Python Software Foundation.
+NumPy is distributed under the `BSD-3-Clause` license, and matplotlib, which only the figures need, is distributed under the matplotlib license, which is based on the license of the Python Software Foundation.
